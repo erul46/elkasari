@@ -11,6 +11,26 @@
   <img src="https://img.shields.io/badge/App-Offline%20PWA-ffc94a?style=for-the-badge" alt="Offline PWA">
 </p>
 
+<p align="center">
+  <img src="./screenshots/peQ.jpg" width="250" alt="PEQ">
+  &nbsp;&nbsp;
+  <img src="./screenshots/crossover.jpg" width="250" alt="Crossover 4-Channel">
+  &nbsp;&nbsp;
+  <img src="./screenshots/mix.jpg" width="250" alt="Mixer">
+</p>
+
+
+<p align="center">
+  <img src="./screenshots/rta.jpg" width="250" alt="RTA">
+  &nbsp;&nbsp;
+  <img src="./screenshots/matrix.jpg" width="250" alt="matrix 4ch">
+  &nbsp;&nbsp;
+  <img src="./screenshots/thema.jpg" width="250" alt="custom thema">
+</p>
+<p align="center">
+  <img src="./screenshots/limiter.jpg" width="250" alt="limiter">
+</p>
+
 ---
 
 ## ✨ Mengapa Memilih ELKASARI DSP S3?
