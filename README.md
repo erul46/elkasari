@@ -100,8 +100,9 @@ Project ini menggunakan board **ESP32-S3** dengan arsitektur *Shared I2S Clock* 
 | **Rotary Encoder** | Kontrol Lokal | `CLK = GPIO 5` \| `DT = GPIO 6` \| `SW = GPIO 7` |
 | **Tombol Fisik** | Back & Mute | `BACK = GPIO 1` \| `MUTE = GPIO 2` |
 
-> 📖 **Panduan Lengkap & Skema Wiring:**  
+> 📖 **Firmware,Panduan Lengkap & Skema Wiring:**  
 > Lihat dokumentasi lengkap di 👉 **[Panduan & Skema Wiring ELKASARI DSP S3](https://erul46.github.io/EDSP32S3/readme_elkasari_dsp.html)**
+>  👉 **[Firmware ELKASARI DSP S3](https://github.com/erul46/Elkasari-DSP-DLMS/tree/main)**
 
 ---
 
