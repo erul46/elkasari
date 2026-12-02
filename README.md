@@ -88,7 +88,7 @@ Project ini menggunakan board **ESP32-S3** dengan arsitektur *Shared I2S Clock* 
 
 1. Pastikan perangkat keras **ESP32-S3** sudah ter-flash firmware **ELKASARI DSP S3** dan dalam keadaan menyala.
 2. Buka halaman Web Dashboard menggunakan browser **Google Chrome** / **Edge** (Android atau Desktop yang mendukung Web Bluetooth):
-   * Buka **[Dashboard ELKASARI DSP S3](.app/src/main/assets/www/index.html)** *(atau URL GitHub Pages Anda)*.
+   * Buka **[Dashboard ELKASARI DSP S3](https://erul46.github.io/EDSP32S3/)** *(atau URL GitHub Pages Anda)*.
 3. *(Opsional)* Pilih **"Add to Home Screen / Install App"** di menu browser agar dashboard terpasang sebagai **Aplikasi Offline (PWA)**.
 4. Ketuk ikon **Bluetooth** di pojok kanan atas, lalu pilih perangkat **`EDSP AXXX 2.4`**.
 5. Masukkan PIN keamanan jika diminta, dan Anda siap melakukan *tuning* DLMS secara nirkabel!
