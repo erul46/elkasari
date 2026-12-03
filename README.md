@@ -11,26 +11,55 @@
   <img src="https://img.shields.io/badge/App-Offline%20PWA-ffc94a?style=for-the-badge" alt="Offline PWA">
 </p>
 
-<p align="center">
-  <img src="/screenshot/peQ.jpg" width="250" alt="PEQ">
-  &nbsp;&nbsp;
-  <img src="/screenshot/crossover.jpg" width="250" alt="Crossover 4-Channel">
-  &nbsp;&nbsp;
-  <img src="/screenshot/mix.jpg" width="250" alt="Mixer">
-</p>
+---
 
+🖥️ Dashboard Preview
 
-<p align="center">
-  <img src="/screenshot/rta.jpg" width="250" alt="RTA">
-  &nbsp;&nbsp;
-  <img src="/screenshot/matrix.jpg" width="250" alt="matrix 4ch">
-  &nbsp;&nbsp;
-  <img src="/screenshot/thema.jpg" width="250" alt="custom thema">
-</p>
-<p align="center">
-  <img src="/screenshot/limiter.jpg" width="250" alt="limiter">
-  <img src="/screenshot/radio.jpg" width="250" alt="radio">
-</p>
+Explore the ELKASARI DSP S3 interface and its main features.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="screenshot/peQ.jpg" width="100%" alt="Parametric EQ"><br>
+      <b>Parametric EQ</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshot/crossover.jpg" width="100%" alt="4-Channel Crossover"><br>
+      <b>4-Channel Crossover</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshot/mix.jpg" width="100%" alt="Audio Mixer"><br>
+      <b>Audio Mixer</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshot/rta.jpg" width="100%" alt="Real Time Analyzer"><br>
+      <b>Real Time Analyzer</b>
+    </td>
+    <td align="center">
+      <img src="screenshot/matrix.jpg" width="100%" alt="4-Channel Matrix"><br>
+      <b>4-Channel Matrix</b>
+    </td>
+    <td align="center">
+      <img src="screenshot/thema.jpg" width="100%" alt="Custom Themes"><br>
+      <b>Custom Themes</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshot/limiter.jpg" width="100%" alt="Limiter"><br>
+      <b>Limiter</b>
+    </td>
+    <td align="center">
+      <img src="screenshot/radio.jpg" width="100%" alt="Internet Radio"><br>
+      <b>Internet Radio</b>
+    </td>
+    <td align="center">
+      <i>More features coming soon</i>
+    </td>
+  </tr>
+</table>
 
 ---
 
