@@ -41,7 +41,7 @@ jobs:
         run: gradle assembleRelease --no-daemon
 
       - name: Upload APK Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: ELKASARI-DSP-S3-v5.11.0-android8-release
           path: app/build/outputs/apk/release/*.apk
